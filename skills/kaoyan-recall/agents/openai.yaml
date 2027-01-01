@@ -1,0 +1,4 @@
+interface:
+  display_name: "考研初试 · 对抗遗忘"
+  short_description: "讲透数学一、408 和英语一的卡点，用原创变式复测错题，区分理解和遗忘"
+  default_prompt: "用 $kaoyan-recall 从我的错题里选一个易错点，换个条件考我，先别给答案。"
