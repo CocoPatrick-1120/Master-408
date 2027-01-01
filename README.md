@@ -6,7 +6,7 @@
 
 | 你现在用的工具 | 选哪个版本 | 怎么开始 |
 | --- | --- | --- |
-| 手机聊天框、不能传文件的 AI | [精简版 TXT](downloads/kaoyan-recall-lite.txt) | 直接复制下方整段提示词，最后一句换成自己的需求 |
+| 各类聊天 AI | [精简版 TXT](downloads/kaoyan-recall-lite.txt) | 直接复制下方整段提示词，最后一句换成自己的需求 |
 | 能读取文本附件的 ChatGPT、Claude、Gemini、DeepSeek、豆包、Kimi、千问等 | [完整版 TXT](downloads/kaoyan-recall-universal.txt) | 上传这一个文件，再发下方启动语。包含六份专项指南 |
 | Codex、Claude Code、Gemini CLI、可导入自定义 Skill 的客户端 | [Skill 安装包](downloads/kaoyan-recall-skill.zip) | 按下方安装说明导入，附可选计分脚本 |
 
